@@ -1,0 +1,19 @@
+2026-11-11 10:25:29.166 INFO  [main] o.e.f.VehicleCreator - Created: CAR 1 Toyota Camry owner=Owner status=READY Car{doors=4, bodyType=SEDAN, engineVolume=2.5}
+2026-11-11 10:25:29.184 DEBUG [main] o.e.m.VehicleFleetManager - Sorted by VehicleByBrandComparator
+2026-11-11 10:25:29.190 INFO  [main] o.e.f.VehicleCreator - Created: CAR 1234AB-7 Toyota Camry owner=Ivanov I.I. status=READY Car{doors=4, bodyType=SEDAN, engineVolume=2.5}
+2026-11-11 10:25:29.190 INFO  [main] o.e.f.VehicleCreator - Created: CAR 5678CD-5 BMW X5 owner=Sidorov S.S. status=READY Car{doors=5, bodyType=SUV, engineVolume=3.0}
+2026-11-11 10:25:29.192 INFO  [main] o.e.f.VehicleCreator - Created: BICYCLE B-001 Trek FX3 owner=Petrov P.P. status=READY Bicycle{gearCount=21, frameType=HYBRID, hasBasket=true}
+2026-11-11 10:25:29.193 INFO  [main] o.e.f.VehicleCreator - Created: BICYCLE B-002 Giant Escape owner=Kozlova A.A. status=READY Bicycle{gearCount=18, frameType=ROAD, hasBasket=false}
+2026-11-11 10:25:29.195 INFO  [main] o.e.f.VehicleCreator - Created: SCOOTER SC-10 Xiaomi MiPro2 owner=Smirnov V.V. status=READY Scooter{electric=true, maxSpeed=25, foldable=true}
+2026-11-11 10:25:29.196 INFO  [main] o.e.f.VehicleCreator - Created: SCOOTER SC-11 Ninebot Max owner=Orlova N.N. status=READY Scooter{electric=true, maxSpeed=30, foldable=true}
+2026-11-11 10:25:29.198 INFO  [main] o.e.f.VehicleCreator - Created: MOTORCYCLE M-777 Yamaha MT-07 owner=Volkov D.D. status=READY Motorcycle{engineVolume=689.0, hasSidecar=false, seatCount=2}
+2026-11-11 10:25:29.198 INFO  [main] o.e.f.VehicleCreator - Created: MOTORCYCLE M-888 Harley-Davidson Street owner=Lebedev K.K. status=READY Motorcycle{engineVolume=750.0, hasSidecar=true, seatCount=2}
+2026-11-11 10:25:29.199 INFO  [main] o.e.f.VehicleCreator - Created: QUADBIKE Q-100 Can-Am Outlander owner=Morozov M.M. status=READY QuadBike{driveType=FOUR_WD, cargoCapacityKg=150, hasWinch=true}
+2026-11-11 10:25:29.200 INFO  [main] o.e.f.VehicleCreator - Created: QUADBIKE Q-200 Polaris Sportsman owner=Fedorova E.E. status=READY QuadBike{driveType=TWO_WD, cargoCapacityKg=80, hasWinch=false}
+2026-11-11 10:25:29.200 WARN  [main] o.e.r.VehicleFileReader - Skip line 11: Required field is empty
+2026-11-11 10:25:29.201 WARN  [main] o.e.r.VehicleFileReader - Skip line 12: Unknown type: UNKNOWN
+2026-11-11 10:25:29.201 WARN  [main] o.e.r.VehicleFileReader - Skip line 13: Number must be positive: -5
+2026-11-11 10:25:29.201 WARN  [main] o.e.r.VehicleFileReader - Skip line 14: Not enough fields
+2026-11-11 10:25:29.201 WARN  [main] o.e.r.VehicleFileReader - Skip line 15: Unknown propulsion: WATER
+2026-11-11 10:25:29.201 WARN  [main] o.e.r.VehicleFileReader - Skip line 16: Invalid number: abc
+2026-11-11 10:25:29.202 INFO  [main] o.e.r.VehicleFileReader - Loaded 10 vehicles
