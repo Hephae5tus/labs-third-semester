@@ -1,0 +1,17 @@
+# ok
+EUROPE;Europe;10180000;West
+STATE;France;1958;NONE;Paris;643801
+STATE;Germany;1990;NONE;Berlin;357022
+STATE;Austria;1955;NONE;Vienna;83871
+STATE;USSR;1922;1991;Moscow;22402200
+STATE;Yugoslavia;1918;1992;Belgrade;255804
+STATE;Czechoslovakia;1918;1993;Prague;127900
+
+# bad
+STATE;BadState
+STATE;;2000;NONE;Nowhere;100
+STATE;Ghost;-50;NONE;Capital;10
+STATE;BrokenYears;2000;1990;Rome;1000
+UNKNOWN;something
+EUROPE;BadEurope;not-a-number;West
+STATE;Monaco;2001;NONE;Monaco;2.02
