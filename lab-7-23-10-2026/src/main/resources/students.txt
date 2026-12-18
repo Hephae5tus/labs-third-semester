@@ -1,0 +1,8 @@
+Alex,20,9.5
+Maria,19,7.5
+Boris,21,8.0
+Anna,18,9.0
+Ivan,22,6.5
+Elena,20,8.5
+Dmitry,19,9.2
+Olga,21,7.0

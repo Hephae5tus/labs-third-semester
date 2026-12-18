@@ -1,0 +1,19 @@
+2026-12-18 11:51:39.447 INFO  [main] o.e.Main - === Task 7: students with grade > 8, sorted by name ===
+2026-12-18 11:51:39.462 INFO  [main] o.e.i.StudentFileReader - Loaded 8 students from students.txt
+2026-12-18 11:51:39.463 INFO  [main] o.e.Main - Custom functional interfaces:
+2026-12-18 11:51:39.474 INFO  [main] o.e.Main -   Student{name='Alex', age=20, grade=9.5}
+2026-12-18 11:51:39.475 INFO  [main] o.e.Main -   Student{name='Anna', age=18, grade=9.0}
+2026-12-18 11:51:39.475 INFO  [main] o.e.Main -   Student{name='Dmitry', age=19, grade=9.2}
+2026-12-18 11:51:39.475 INFO  [main] o.e.Main -   Student{name='Elena', age=20, grade=8.5}
+2026-12-18 11:51:39.475 INFO  [main] o.e.Main - Builtin java.util.function:
+2026-12-18 11:51:39.478 INFO  [main] o.e.Main -   Student{name='Alex', age=20, grade=9.5}
+2026-12-18 11:51:39.480 INFO  [main] o.e.Main -   Student{name='Anna', age=18, grade=9.0}
+2026-12-18 11:51:39.481 INFO  [main] o.e.Main -   Student{name='Dmitry', age=19, grade=9.2}
+2026-12-18 11:51:39.481 INFO  [main] o.e.Main -   Student{name='Elena', age=20, grade=8.5}
+2026-12-18 11:51:39.481 INFO  [main] o.e.Main - === Task 19: ternaryOperator ===
+2026-12-18 11:51:39.484 INFO  [main] o.e.Main - Custom: even:4 / odd:5
+2026-12-18 11:51:39.485 INFO  [main] o.e.Main - Builtin: even:4 / odd:5
+2026-12-18 11:51:39.487 INFO  [main] o.e.Main - Builtin strings: short:hi / long:functional
+2026-12-18 11:51:39.487 INFO  [main] o.e.Main - === Task 31: reverse string ===
+2026-12-18 11:51:39.489 INFO  [main] o.e.Main - Custom: Lambda -> adbmaL
+2026-12-18 11:51:39.490 INFO  [main] o.e.Main - Builtin: Lambda -> adbmaL
