@@ -1,0 +1,3 @@
+Hello, world!!! Java-8 & Stream API: test123.
+alpha beta, gamma42 delta.
+(привет) мир---код.
