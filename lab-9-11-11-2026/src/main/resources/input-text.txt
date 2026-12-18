@@ -1,3 +1,0 @@
-Programming textbooks explain algorithms carefully.
-An idea is easy. Implementation needs attention and code!
-Objects, classes and methods form a model. Vowels are a, e, i, o, u.

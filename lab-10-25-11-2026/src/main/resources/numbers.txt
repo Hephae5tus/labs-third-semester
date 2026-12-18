@@ -1,0 +1,8 @@
+# Format: locale=rawNumber
+# First non-comment line: N=<count>
+N=5
+en_US=1,234.56
+ru_RU=2 500,75
+de_DE=1000,5
+fr_FR=3 141,59
+en_GB=42.0
