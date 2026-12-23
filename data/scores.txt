@@ -1,0 +1,10 @@
+уауауа;190
+Player;100
+Player;90
+Matvey;20
+Player;10
+Player;0
+Player;0
+Player;0
+Player;0
+Player;0
